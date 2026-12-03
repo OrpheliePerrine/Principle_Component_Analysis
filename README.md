@@ -14,4 +14,4 @@ We kept only African rows and only the country-profile columns (no COVID columns
 
 **How to run:** open the notebook in Google Colab, upload the CSV next to it, then Runtime > Run all.
 
-**Group members:** (add names)
+**Group members:** Perrine Orphelie and Effiong Emmanuel
